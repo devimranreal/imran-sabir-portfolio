@@ -2,7 +2,8 @@ import { readFile, writeFile, readdir, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { render, profile } from '../.build-ssr/entry-server.js';
 
-const base = process.env.SITE_URL ? new URL(process.env.SITE_URL) : null;
+const siteUrl = process.env.SITE_URL || profile.seo.siteUrl;
+const base = siteUrl ? new URL(siteUrl) : null;
 if (base && !['http:', 'https:'].includes(base.protocol)) throw new Error('SITE_URL must use HTTP or HTTPS.');
 
 const data = {

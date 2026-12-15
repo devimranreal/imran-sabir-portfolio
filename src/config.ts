@@ -33,6 +33,7 @@ export const profile = {
     tiktok: 'https://www.tiktok.com/@cybernetic_dream?_r=1&_t=ZS-95MHRW2EZy4',
   },
   seo: {
+    siteUrl: 'https://imran-sabir-portfolio-preview.imran-sabir-5197.chatgpt.site/',
     shareDescription: 'Six worlds. One creative mind. Explore the immersive portfolio of Imran Sabir from Lahore, Pakistan.',
     description: 'Explore the creative world of Imran Sabir, an emerging AI web developer and content creator from Lahore, Pakistan, specializing in immersive websites and digital experiences.',
   },

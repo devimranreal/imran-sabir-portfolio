@@ -33,7 +33,7 @@ The originals and preparation ZIPs are preserved in the working environment and 
 
 1. Create a private GitHub repository named `imran-sabir-portfolio` and connect it to this project. Install or grant the Cloudflare Pages GitHub integration access to that repository.
 2. In Cloudflare, create a **Pages** project from Git. Choose `main` as the production branch. Use `npm run build` as the build command and `dist` as the output directory. Set `NODE_VERSION` to `22` if the builder uses an older Node version.
-3. Once the final HTTPS address is known, set `SITE_URL` to that address and rebuild. The build writes canonical and absolute Open Graph URLs, sitemap and robots files.
+3. The current production origin is configured in `src/config.ts`. When moving to a new host, set `SITE_URL` to the new HTTPS address and rebuild. The build writes canonical and absolute Open Graph URLs, sitemap and robots files.
 4. If you prefer Direct Upload, build with the final address and upload the entire `dist/` directory to a Pages project.
 
 The site requires no server, database, API keys or paid packages. The Git repository can remain private while the deployed website is public.
