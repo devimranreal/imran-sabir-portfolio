@@ -12,6 +12,7 @@ import { CinematicVideo, VideoDirector } from './components/Video';
 import { Atmosphere, ScrollMotion, useMotionAllowed } from './components/Motion';
 import { Gallery, ProjectDialog } from './components/Gallery';
 import { Contact } from './components/Contact';
+import { WhatsAppIcon } from './components/WhatsAppIcon';
 import { useNearViewport } from './components/useNearViewport';
 
 const styleAccent = (color: string): CSSProperties => ({ '--accent': color }) as CSSProperties;
@@ -209,7 +210,7 @@ function Services() {
             </button>)}
           </div>
           <p className="service-description" aria-live="polite">{selected.description}</p>
-          <a className="button button--primary" href={inquiry} target="_blank" rel="noreferrer">Discuss Your Project <ArrowUpRight size={17} /></a>
+          <a className="button button--primary" href={inquiry} target="_blank" rel="noreferrer"><WhatsAppIcon size={17} /> Discuss Your Project <ArrowUpRight size={17} /></a>
         </div>
         <div className="developer-media" data-reveal>
           <CinematicVideo world={worlds[3]} />

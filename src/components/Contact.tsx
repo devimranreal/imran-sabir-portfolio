@@ -1,7 +1,8 @@
-import { ArrowUpRight, Check, Copy, Instagram, Mail, MessageCircle, Music2 } from 'lucide-react';
+import { ArrowUpRight, Check, Copy, Instagram, Mail, Music2 } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import type { FormEvent } from 'react';
 import { creativeServices, profile, services, whatsapp } from '../config';
+import { WhatsAppIcon } from './WhatsAppIcon';
 
 export function Contact() {
   const [copied, setCopied] = useState<'yes' | 'select' | null>(null);
@@ -59,7 +60,7 @@ export function Contact() {
       <h2>Let’s create something <em>extraordinary.</em></h2>
       <p>Have a website, creative project or collaboration in mind? Tell me what you’re imagining.</p>
       <div className="contact-links">
-        <a href={contact.whatsapp} target="_blank" rel="noreferrer"><MessageCircle size={20} /><span>WhatsApp<small>{contact.phone}</small></span><ArrowUpRight size={17} /></a>
+        <a href={contact.whatsapp} target="_blank" rel="noreferrer"><WhatsAppIcon /><span>WhatsApp<small>{contact.phone}</small></span><ArrowUpRight size={17} /></a>
         <div className="email-row">
           <Mail size={20} />
           <div><span>Email</span><a ref={address} href={`mailto:${contact.email}`}>{contact.email}</a></div>
@@ -91,7 +92,7 @@ export function Contact() {
       <label>Project description
         <textarea name="description" rows={4} required maxLength={1150} placeholder="Tell me a little about what you’d like to create." />
       </label>
-      <button type="submit" className="button button--primary">Open WhatsApp <ArrowUpRight size={17} /></button>
+      <button type="submit" className="button button--primary"><WhatsAppIcon size={17} /> Open WhatsApp <ArrowUpRight size={17} /></button>
       {status && <p role="status">{status}</p>}
     </form>
   </div>;

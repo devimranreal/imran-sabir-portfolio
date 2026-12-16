@@ -1,3 +1,5 @@
+const whatsappNumber = '03294963776';
+
 export const profile = {
   name: 'Imran Sabir',
   title: 'AI Web Developer & Content Creator',
@@ -26,8 +28,8 @@ export const profile = {
     { name: 'Claude', use: 'Creative and technical thinking' },
   ],
   contact: {
-    phone: '+923293963776',
-    whatsapp: 'https://wa.me/923293963776',
+    phone: whatsappNumber,
+    whatsapp: `https://wa.me/92${whatsappNumber.slice(1)}`,
     email: 'realimrandeveloper@gmail.com',
     instagram: 'https://www.instagram.com/cybernaticdream?igsh=aTE2ZWtsbDhsNmxx',
     tiktok: 'https://www.tiktok.com/@cybernetic_dream?_r=1&_t=ZS-95MHRW2EZy4',
